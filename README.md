@@ -14,11 +14,11 @@ planos de leitura e oração — e modo offline completo.
 |---|---|---|
 | **Android** (7.0+) | `biblia-epignosis.apk` | [⬇ Descarregar APK](../../releases/download/android/biblia-epignosis.apk) |
 | **Windows** (10/11, 64 bits) | `biblia-epignosis-setup.exe` | [⬇ Descarregar instalador](../../releases/download/windows/biblia-epignosis-setup.exe) |
-| **iPhone / iPad** (iOS 15+) | `biblia-epignosis.ipa` | [⬇ Descarregar IPA](../../releases/download/ios/biblia-epignosis.ipa) |
+| **iPhone / iPad** (iOS 15+) | `.ipa` | [⬇ Ver ficheiros do release iOS](../../releases/tag/ios) |
 
 Links diretos, permanentes e sem login: apontam sempre para a **compilação mais recente**
-de cada plataforma. As versões e as somas de verificação ficam na
-[página de releases](../../releases).
+de cada plataforma (Android e Windows). No iOS, o ficheiro disponível depende da assinatura
+— ver a secção abaixo. Versões e somas de verificação: [página de releases](../../releases).
 
 ---
 
@@ -49,8 +49,9 @@ Funciona 100% offline depois da instalação. Requer Windows 10/11 de 64 bits.
 
 ### 🍎 iPhone / iPad
 
-O iOS não permite instalar aplicações fora da App Store com a mesma facilidade do Android.
-Consoante o ficheiro disponível no release:
+O iOS não permite instalar aplicações fora da App Store com a mesma facilidade do Android,
+e **exige sempre assinatura**. Consulte o [release `ios`](../../releases/tag/ios) para ver qual
+o ficheiro disponível:
 
 - **`biblia-epignosis.ipa` (assinado)** — instala apenas em dispositivos registados no perfil
   de provisionamento (distribuição *ad-hoc*). Use Finder/AirDrop ou uma ferramenta de sideload.
@@ -64,7 +65,8 @@ Requer iOS 15.0 ou superior.
 
 ## Verificar a integridade
 
-Cada ficheiro tem um `.sha256` correspondente no mesmo release.
+Cada ficheiro tem um `.sha256` correspondente no mesmo release (no iOS, um único
+`checksums.txt` cobre todos os ficheiros).
 No Windows (PowerShell):
 
 ```powershell
