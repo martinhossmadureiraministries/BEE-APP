@@ -105,4 +105,35 @@ custo anual). Pode confirmar a integridade pelo SHA-256 acima.
 
 ---
 
-© Ministérios Martinho S. Madureira. Distribuição gratuita.
+## Quem desenvolveu
+
+| | |
+|---|---|
+| **Desenvolvedor** | Martinho S. S. Madureira |
+| **Ministério responsável** | Ministério Martinho S. S. Madureira (*Martinho S. S. Madureira Ministries*) |
+| **País** | Angola |
+| **Email** | martinhossmadureiraministries@gmail.com |
+| **WhatsApp** | [+244 927 791 547](https://wa.me/244927791547) |
+| **Site / app web** | <https://epignosis-scripture-companion.lovable.app> |
+
+**Martinho S. S. Madureira** é estudioso da Bíblia, líder de jovens e produtor de
+conteúdos teológicos em Angola. Casado com Ilda Madureira, dedica a vida a criar pontes
+entre a sã doutrina e as novas ferramentas digitais.
+
+A **Bíblia de Estudo Epignósis** foi idealizada, escrita e desenvolvida por ele, e é
+assinada pelo **Ministério Martinho S. S. Madureira**, que assegura o desenvolvimento, a
+publicação das atualizações e a distribuição gratuita da aplicação. O propósito é
+simples: colocar uma Bíblia de estudo completa — texto integral, comentários,
+referências cruzadas, dicionários, mapas, interlinear e planos de leitura — nas mãos de
+qualquer crente, **sem custo e a funcionar sem internet**.
+
+Toda a aplicação (Android, Windows e versão web) é distribuída **gratuitamente**. Não há
+compras dentro da aplicação. Quem quiser semear neste trabalho pode fazê-lo pela área
+**Doações** dentro da app.
+
+Encontrou um problema, tem uma sugestão ou quer contar como a app o ajudou? Escreva para
+o email ou pelo WhatsApp acima — a mensagem chega directamente ao desenvolvedor.
+
+---
+
+© Ministério Martinho S. S. Madureira. Distribuição gratuita
