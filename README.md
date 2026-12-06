@@ -14,11 +14,14 @@ planos de leitura e oração — e modo offline completo.
 |---|---|---|
 | **Android** (7.0+) | `biblia-epignosis.apk` | [⬇ Descarregar APK](../../releases/download/android/biblia-epignosis.apk) |
 | **Windows** (10/11, 64 bits) | `biblia-epignosis-setup.exe` | [⬇ Descarregar instalador](../../releases/download/windows/biblia-epignosis-setup.exe) |
-| **iPhone / iPad** (iOS 15+) | `.ipa` | [⬇ Ver ficheiros do release iOS](../../releases/tag/ios) |
 
 Links diretos, permanentes e sem login: apontam sempre para a **compilação mais recente**
-de cada plataforma (Android e Windows). No iOS, o ficheiro disponível depende da assinatura
-— ver a secção abaixo. Versões e somas de verificação: [página de releases](../../releases).
+de cada plataforma. Versões e somas de verificação: [página de releases](../../releases).
+
+> **iPhone / iPad:** a versão iOS está temporariamente indisponível para distribuição
+> pública (requisitos da Apple para assinatura e TestFlight). A app continua a funcionar
+> no Safari/Chrome do iPhone como aplicação web progressiva, através do botão
+> *Adicionar ao ecrã principal*.
 
 ---
 
@@ -46,22 +49,6 @@ Android recusar a atualização, é sinal de que instalou antes uma cópia de ou
    Menu Iniciar.
 
 Funciona 100% offline depois da instalação. Requer Windows 10/11 de 64 bits.
-
-### 🍎 iPhone / iPad
-
-O iOS não permite instalar aplicações fora da App Store com a mesma facilidade do Android,
-e **exige sempre assinatura**. Consulte o [release `ios`](../../releases/tag/ios) para ver qual
-o ficheiro disponível:
-
-- **`biblia-epignosis.ipa` (assinado)** — instala apenas em dispositivos registados no perfil
-  de provisionamento (distribuição *ad-hoc*). Use Finder/AirDrop ou uma ferramenta de sideload.
-- **`biblia-epignosis-unsigned.ipa`** — **não** instala tal e qual. Tem de ser re-assinado com
-  o seu Apple ID, por exemplo com **Sideloadly** ou **AltStore**.
-- **Recomendado:** TestFlight ou App Store, a partir da compilação `app-store-connect`.
-
-Requer iOS 15.0 ou superior.
-
----
 
 ## Verificar a integridade
 
@@ -91,7 +78,6 @@ O sufixo numérico (ex.: `1.10.0.130`) é o *build number* sequencial.
 
 - **Android** → [release `android`](../../releases/tag/android)
 - **Windows** → [release `windows`](../../releases/tag/windows)
-- **iOS** → [release `ios`](../../releases/tag/ios)
 
 ---
 
@@ -107,6 +93,11 @@ A Bíblia, os mapas, o interlinear e os planos incluídos funcionam offline.
 Abra uma *issue* neste repositório com a plataforma, a versão (visível em
 *Configurações → Sobre*) e uma descrição do problema. Para falhas de segurança, siga a
 política de divulgação responsável do projeto em vez de abrir uma issue pública.
+
+**E no iPhone?**
+Por agora, use a versão web: abra o site no Safari e escolha *Partilhar → Adicionar ao ecrã
+principal*. Fica com ícone e funcionamento offline, sem App Store. A app nativa para iOS
+volta quando o processo de assinatura/TestFlight estiver concluído.
 
 **Porque é que o Windows avisa que o ficheiro é desconhecido?**
 Porque o instalador não tem um certificado de assinatura de código comercial (que tem um
