@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-06T17:33:46.316Z",
+  "updatedAt": "2026-12-07T02:48:19.111Z",
   "android": {
-    "downloads": 0,
+    "downloads": 2,
     "since": "2026-12-06",
     "lastVersion": "1.10.0.184",
     "lastPublishedAt": "2026-12-06",
-    "lastTransfer": 0
+    "lastTransfer": 2
   },
   "windows": {
     "downloads": 0,
